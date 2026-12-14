@@ -8,10 +8,10 @@
   "main": "n/a",
   "devDependencies": {
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "markdownlint-cli": "0.50.1",
     "npm-run-all2": "9.1.0",
-    "prettier": "3.10.1"
+    "prettier": "3.10.3"
   },
   "scripts": {
     "precommit": "lint-staged",
